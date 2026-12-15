@@ -1,0 +1,6 @@
+.git
+jenkins
+Jenkinsfile
+README.md
+*.xml
+trivy-report.txt
